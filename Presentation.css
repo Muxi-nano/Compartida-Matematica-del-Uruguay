@@ -1,0 +1,32 @@
+body{
+	background-color: #96c8a2;
+}
+
+table{
+	margin-left: auto;
+	margin-right: auto;
+}
+
+h1, h2, h3, p, li{
+	font-family: "Comic Sans MS", "Helvetica Neue", sans-serif;
+	text-align: center;
+	color: #18453b;
+}
+
+h1{
+	font-size: 60px;
+}
+
+h2{
+	font-size: 30px;
+	font-weight: 400;
+}
+
+h3{
+	font-size: 20px;
+	font-weight: bold;
+}
+
+p{
+	font-size: 18px;
+}
